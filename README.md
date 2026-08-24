@@ -1,16 +1,21 @@
-## Hi there 👋
+# indepthcode_
 
-<!--
-**indepthcodehq/indepthcodehq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack TypeScript studio — business dashboards, workflow automations, and AI agents that act on your data.
 
-Here are some ideas to get you started:
+**Stack:** TypeScript · Node.js / Fastify · React / Vite · SQLite · Claude + MCP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **Business dashboards** that pull live data from the tools you already use — GitHub, Cloudflare, Stripe, internal APIs
+- **Workflow automations** — webhooks, scheduled jobs, API-to-API syncs, with retries, logging, and error alerts
+- **AI agent features** — Claude-powered assistants wired into real products through MCP, with scoped permissions and an audit trail
+
+## How I work
+
+Scope agreed up front · working software early · short feedback loops · a documented handover your team can build on.
+
+## Find me
+
+- Contra — [contra.com/indepthcode](https://contra.com/indepthcode)
+- Fiverr — [fiverr.com/indepthcode](https://www.fiverr.com/indepthcode)
+- Email — indepthcode@proton.me
